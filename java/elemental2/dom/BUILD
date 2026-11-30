@@ -66,6 +66,9 @@ filegroup(
         "//third_party:mediakeys.js",
         "//third_party:w3c_trusted_types.js",
         "//third_party:web_animations.js",
+        # Must precede w3c_dom1.js where Element implements ARIAMixin. Otherwise
+        # Element subtypes are dropped from some unions (e.g. TexImageSource).
+        "//third_party:w3c_aria_mixin.js",
         "//third_party:w3c_dom1.js",
         ":w3c_dom2_patched",
         "//third_party:w3c_dom3.js",
@@ -109,7 +112,6 @@ filegroup(
         "//third_party:wicg_resizeobserver.js",
         "//third_party:wicg_attribution_reporting.js",
         "//third_party:wicg_entries.js",
-        "//third_party:w3c_aria_mixin.js",
         "//third_party:w3c_gamepad.js",
     ],
 )
