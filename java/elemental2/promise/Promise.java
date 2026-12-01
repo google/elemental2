@@ -106,11 +106,15 @@ public class Promise<T extends @Nullable Object> implements IThenable<T> {
     }
   }
 
+  // TODO(b/576816812): J2Wasm does not support plain Java array generic typed arrays.
+  // J2WASM_ONLY @GwtIncompatible
   @JsOverlay
   public static <V extends @Nullable Object> Promise<V[]> all(IThenable<? extends V>... promises) {
     return allInternal(promises);
   }
 
+  // TODO(b/576816812): J2Wasm does not support plain Java array generic typed arrays.
+  // J2WASM_ONLY @GwtIncompatible
   @JsMethod(name = "all")
   private static native <V extends @Nullable Object> Promise<V[]> allInternal(
       IThenable<? extends V>[] promises);
