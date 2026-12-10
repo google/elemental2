@@ -19,8 +19,6 @@ jsinterop_generator_import(
     name = "promise",
     srcs = glob(["*.java"]),
     enable_jspecify_support = True,
-    generate_j2wasm_build_test = True,
-    generate_j2wasm_library = True,
     gwt_module_name = "elemental2.promise.Promise",
     gwt_xml = "Promise.gwt.xml",
     j2wasm_srcs = [":processed_j2wasm_srcs"],
