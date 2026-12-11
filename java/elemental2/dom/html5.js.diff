@@ -6,7 +6,7 @@
 < /** @typedef {!CanvasRenderingContext2D|!ImageBitmapRenderingContext|!WebGLRenderingContext|!WebGL2RenderingContext|!GPUCanvasContext} */
 ---
 > /** @typedef {Object} */
-1138c1138
+1144c1144
 < /** @type {!PredefinedColorSpace|undefined} */
 ---
 > /** @type {string|undefined} */
