@@ -437,7 +437,9 @@ elemental2.core.JsIterator.ForEachCallbackFn.onInvoke.p1
 elemental2.core.JsIterator.MapMapperFn.onInvoke.p1
 elemental2.core.JsIterator.ReduceReducerFn.onInvoke.p2
 elemental2.core.JsIterator.SomePredicateFn.onInvoke.p1
+elemental2.core.JsIterator.chunks.chunkSize
 elemental2.core.JsIterator.drop.limit
+elemental2.core.JsIterator.includes.skippedElements
 elemental2.core.JsIterator.take.limit
 elemental2.core.JsMap.getSize
 elemental2.core.JsMap.size
