@@ -382,6 +382,7 @@ elemental2.dom.NodeFilter.SHOW_PROCESSING_INSTRUCTION
 elemental2.dom.NodeFilter.SHOW_TEXT
 elemental2.dom.NodeList.length
 elemental2.dom.NodeList.item.index
+elemental2.dom.Notification.maxActions
 elemental2.dom.OffscreenCanvas.height
 elemental2.dom.OffscreenCanvas.width
 elemental2.dom.Performance.setResourceTimingBufferSize.maxSize
