@@ -1,3 +1,4 @@
+# go/keep-sorted start
 elemental2.webcrypto.webcrypto.AesCtrParams.getLength
 elemental2.webcrypto.webcrypto.AesCtrParams.setLength.length
 elemental2.webcrypto.webcrypto.AesDerivedKeyParams.getLength
@@ -23,3 +24,4 @@ elemental2.webcrypto.webcrypto.RsaKeyGenParams.setModulusLength.modulusLength
 elemental2.webcrypto.webcrypto.RsaPssParams.getSaltLength
 elemental2.webcrypto.webcrypto.RsaPssParams.setSaltLength.saltLength
 elemental2.webcrypto.webcrypto.SubtleCrypto.deriveBits.length
+# go/keep-sorted end

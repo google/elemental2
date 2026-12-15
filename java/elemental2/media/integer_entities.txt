@@ -1,3 +1,4 @@
+# go/keep-sorted start
 elemental2.media.AnalyserNode.fftSize
 elemental2.media.AnalyserNode.frequencyBinCount
 elemental2.media.AudioBuffer.copyFromChannel.channelNumber
@@ -14,11 +15,7 @@ elemental2.media.AudioDestinationNode.maxChannelCount
 elemental2.media.AudioNode.channelCount
 elemental2.media.AudioNode.connect.input
 elemental2.media.AudioNode.connect.output
-elemental2.media.AudioNode.connect.output
 elemental2.media.AudioNode.disconnect.input
-elemental2.media.AudioNode.disconnect.output
-elemental2.media.AudioNode.disconnect.output
-elemental2.media.AudioNode.disconnect.output
 elemental2.media.AudioNode.disconnect.output
 elemental2.media.AudioNode.numberOfInputs
 elemental2.media.AudioNode.numberOfOutputs
@@ -51,3 +48,4 @@ elemental2.media.MediaElementAudioSourceOptions.setChannelCount.channelCount
 elemental2.media.OfflineAudioContext.constructor.length
 elemental2.media.OfflineAudioContext.constructor.numberOfChannels
 elemental2.media.ScriptProcessorNode.bufferSize
+# go/keep-sorted end

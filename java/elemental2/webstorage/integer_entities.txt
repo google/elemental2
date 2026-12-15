@@ -1,2 +1,4 @@
-elemental2.webstorage.Storage.key.index
+# go/keep-sorted start
 elemental2.webstorage.Storage.getLength
+elemental2.webstorage.Storage.key.index
+# go/keep-sorted end

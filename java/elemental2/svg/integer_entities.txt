@@ -1,3 +1,4 @@
+# go/keep-sorted start
 elemental2.svg.SVGAngle.convertToSpecifiedUnits.unitType
 elemental2.svg.SVGAngle.newValueSpecifiedUnits.unitType
 elemental2.svg.SVGAngle.unitType
@@ -58,16 +59,16 @@ elemental2.svg.SVGPointList.removeItem.index
 elemental2.svg.SVGPointList.replaceItem.index
 elemental2.svg.SVGPreserveAspectRatio.align
 elemental2.svg.SVGPreserveAspectRatio.meetOrSlice
-elemental2.svg.SVGStringList.getItem.index
-elemental2.svg.SVGStringList.insertItemBefore.index
-elemental2.svg.SVGStringList.numberOfItems
-elemental2.svg.SVGStringList.removeItem.index
-elemental2.svg.SVGStringList.replaceItem.index
 elemental2.svg.SVGSVGElement.getZoomAndPan
 elemental2.svg.SVGSVGElement.setZoomAndPan.zoomAndPan
 elemental2.svg.SVGSVGElement.suspendRedraw
 elemental2.svg.SVGSVGElement.suspendRedraw.maxWaitMilliseconds
 elemental2.svg.SVGSVGElement.unsuspendRedraw.suspendHandleId
+elemental2.svg.SVGStringList.getItem.index
+elemental2.svg.SVGStringList.insertItemBefore.index
+elemental2.svg.SVGStringList.numberOfItems
+elemental2.svg.SVGStringList.removeItem.index
+elemental2.svg.SVGStringList.replaceItem.index
 elemental2.svg.SVGTextContentElement.getCharNumAtPosition
 elemental2.svg.SVGTextContentElement.getComputedTextLength
 elemental2.svg.SVGTextContentElement.getEndPositionOfChar.offset
@@ -92,3 +93,4 @@ elemental2.svg.SVGViewSpec.getZoomAndPan
 elemental2.svg.SVGViewSpec.setZoomAndPan.zoomAndPan
 elemental2.svg.SVGZoomAndPan.getZoomAndPan
 elemental2.svg.SVGZoomAndPan.setZoomAndPan.zoomAndPan
+# go/keep-sorted end
